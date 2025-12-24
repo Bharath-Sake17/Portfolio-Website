@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bharath Kumar Sake | Portfolio</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, sans-serif;
+}
+body{
+    background:#0f172a;
+    color:white;
+}
+nav{
+    position:sticky;
+    top:0;
+    background:#020617;
+    padding:15px 40px;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    z-index:100;
+}
+nav ul{
+    list-style:none;
+    display:flex;
+    font-size: larger;
+}
+nav ul li{
+    margin-left:20px;
+}
+nav ul li a{
+    color:#38bdf8;
+    text-decoration:none;
+}
+nav ul li a:hover{
+    color:white;
+}
+.logo{
+    color:#38bdf8;
+    font-size:22px;
+}
+section{
+    padding:80px 40px;
+    opacity:0;
+    transform:translateY(40px);
+    transition:0.8s ease;
+}
+section.show{
+    opacity:1;
+    transform:translateY(0);
+}
+
+/* HOME */
+.home{
+    text-align:center;
+    background:linear-gradient(135deg,#1e3a8a,#020617);
+}
+.home span{
+    color:#38bdf8;
+}
+.btn{
+    display:inline-block;
+    margin-top:25px;
+    padding:12px 25px;
+    background:#38bdf8;
+    color:#020617;
+    text-decoration:none;
+    font-weight:bold;
+    border-radius:25px;
+    transition:0.3s;
+}
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* SKILLS */
+.skill{
+    margin:15px 0;
+}
+.skill-name{
+    margin-bottom:5px;
+}
+.skill-bar{
+    background:#1e293b;
+    border-radius:10px;
+    overflow:hidden;
+}
+.skill-bar span{
+    display:block;
+    height:12px;
+    background:#38bdf8;
+}
+
+/* PROJECTS */
+.project{
+    display:flex;
+    gap:30px;
+    align-items:center;
+    background:#1e293b;
+    padding:20px;
+    margin:25px 0;
+    border-radius:15px;
+    transition:0.4s;
+}
+.project:hover{
+    transform:scale(1.03);
+    background:#020617;
+}
+.project img{
+    width:45%;
+    border-radius:10px;
+}
+.project-text{
+    width:55%;
+}
+
+/* CONTACT */
+.center-heading{
+    text-align:center;
+    margin-bottom:30px;
+}
+.contact-form{
+    max-width:500px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+}
+.contact-form input,
+.contact-form textarea{
+    margin:10px 0;
+    padding:12px;
+    border:none;
+    border-radius:5px;
+}
+.contact-form button{
+    padding:12px;
+    background:#38bdf8;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+    border-radius:5px;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:25px;
+    background:#020617;
+}
+.social-links img{
+    width:40px;
+    margin:0 10px;
+    filter:invert(1);
+    transition:0.3s;
+    background-color: bisque;
+}
+.social-links img:hover{
+    transform:scale(1.2);
+}
+.phone-text{
+    margin-top:10px;
+    font-size:14px;
+    color:#cbd5f5;
+    text-decoration: none;
+}
+.project.reverse{
+    flex-direction: row-reverse;
+}
+.phone-call{
+    text-decoration:none;
+}
+/* EDUCATION */
+.education-item{
+    background:#1e293b;
+    padding:25px;
+    margin:20px 0;
+    border-radius:15px;
+    transition:0.3s;
+}
+
+.education-item:hover{
+    background:#020617;
+    transform:scale(1.02);
+}
+
+.edu-institute{
+    color:#38bdf8;
+    font-weight:bold;
+    margin-top:5px;
+}
+
+.edu-year{
+    font-size:14px;
+    color:#cbd5f5;
+    margin:5px 0;
+}
+
+.edu-desc{
+    margin-top:10px;
+    line-height:1.6;
+}
+/* ABOUT ME TEXT */
+#about p{
+    font-size:18px;          /* slightly larger text */
+    line-height:1.8;         /* better readability */
+    max-width:900px;         /* keeps text nicely centered */
+    margin-top:20px;
+    color:#e5e7eb;           /* soft white for readability */
+}
+
+
+
+</style>
+</head>
+
+<body>
+
+<nav>
+    <h2 class="logo">Bharat Kumar``S</h2>
+    <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#education">Education</a></li>
+         <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+         <li><a href="#certificate">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- HOME -->
+<section id="home" class="home">
+    <h1>Hello, I'm <span id="typing"></span></h1>
+    <h3>Java Backend Developer With Basic  Frontend Knowledge | Java | Spring Boot | HTML CSS & JavaScript</h3>
+    <p>MCA Graduate passionate about building applications</p>
+</section>
+
+<!-- ABOUT -->
+<section id="about">
+    <h1>About Me</h1>
+    <p>
+I am a 2025 MCA graduate with a strong interest in Java backend development using
+Spring Boot. I have hands-on experience in developing web applications using
+Java, JDBC, Hibernate, Spring Boot, and MySQL, along with frontend basics in
+HTML, CSS, and JavaScript.
+<br><br>
+I enjoy building complete applications by integrating backend logic with clean
+and responsive user interfaces. I am a quick learner with a self-motivated
+mindset and good communication skills, currently seeking an entry-level
+opportunity where I can grow as a Java backend developer and contribute to
+real-world software projects.
+</p>
+
+</section>
+<!-- EDUCATION -->
+<section id="education">
+    <h1>Education</h1>
+
+    <div class="education-item">
+        <h3>Master of Computer Applications (MCA)</h3>
+        <p class="edu-institute">Sri Balaji PG college(MCA) - Affelated by JNTUA</p>
+        <p class="edu-year">2023 – 2025</p>
+        <p class="edu-desc">
+            CGPA: 8.26
+        </p>
+    </div>
+
+    <div class="education-item">
+        <h3>Bachelor’s Degree (MSCS)</h3>
+        <p class="edu-institute">Government College(Autonomous) - Sri KrishnaDevayara Univerity</p>
+        <p class="edu-year">2020 – 2023</p>
+        <p class="edu-desc">
+            CGPA: 9.05
+        </p>
+    </div>
+    <div class="education-item">
+        <h3>Intermediate (12th Grade)</h3>
+        <p class="edu-institute">APMS Junior College</p>
+        <p class="edu-year">2018 – 2020</p>
+        <p class="edu-desc">
+            CGPA: 9.11
+        </p>
+    </div>
+    <div class="education-item">
+        <h3>SSC (10th Grade)</h3>
+        <p class="edu-institute">ZP High School</p>
+        <p class="edu-year">2017 – 2018</p>
+        <p class="edu-desc">
+            CGPA: 9.3
+        </p>
+    </div>
+</section>
+<section id="projects">
+    <h1>Projects</h1>
+
+    <!-- Project 1 -->
+    <div class="project">
+        <img src="./img01.jpg" alt="Project">
+        <div class="project-text">
+            <h1>Hospital Management System</h1><br>
+             <p>
+                <h4>Project description:</h4>
+                The Hospital Management System is a web application designed to manage day-to-day operations inside a hospital in an organized and efficient manner. 
+                The system helps in managing patients, doctors, appointments, staff, and bed allocation through a centralized platform.
+            
+            </p>
+             <br>
+            <p><h4>Technologies Used:</h4>
+            Java | Spring Boot | MySQL | HTML | CSS | JavaScript | Thymeleaf | SendGrid | AWS S3</p>
+        </div>
+    </div>
+
+    <!-- Project 2 (REVERSED) -->
+    <div class="project reverse">
+        <img src="https://www.chennaigatedcommunity.com/admin/assets/img/projects/project_cover_12.webp" alt="Project">
+        <div class="project-text">
+            <h1>Gated Community Complaint-Tracker</h1><br>
+             <p>
+                <h4>Project description:</h4>
+                The Gated Community Complaint Tracker Application is a web-based system designed to efficiently manage and track complaints in apartment and gated communities. In traditional systems, complaints are often handled manually, leading to delays, lack of transparency, and unresolved issues. This application provides a structured and centralized platform for residents and administrators to manage complaints effectively.
+
+Residents can register, log in, submit complaints related to issues such as water supply, electricity, or maintenance, and track the status of their complaints in real time. The system ensures transparency by allowing residents to view complaint history and updates provided by the administration.
+         </p>
+             <br>
+            <p><h4>Technologies Used:</h4>
+            Java | MySQL | Servlets | JDBC based application</p>
+        </div>
+    </div>
+
+    <!-- Project 3 -->
+    <div class="project">
+        <img src="./852d8655-d36e-4f11-9c93-887102b5d407.png" alt="Project">
+        <div class="project-text">
+            <h1>Portfolio Website</h1><br>
+            <p>
+                <h4>Project description:</h4>
+                 A personal portfolio website showcasing skills, projects, and contact information. Designed with a modern UI and responsive layout.
+            </p>
+             <br>
+            <p><h4>Technologies Used:</h4>
+            HTML | CSS | JavaScript</p>
+        </div>
+    </div>
+</section>
+
+
+<!-- SKILLS -->
+<section id="skills">
+    <h1>My Skills</h1>
+
+    <div class="skill">
+        <div class="skill-name">Java</div>
+        <div class="skill-bar"><span style="width:100%"></span></div>
+    </div>
+
+    <div class="skill">
+        <div class="skill-name">Spring Boot</div>
+        <div class="skill-bar"><span style="width:80%"></span></div>
+    </div>
+
+    <div class="skill">
+        <div class="skill-name">HTML & CSS</div>
+        <div class="skill-bar"><span style="width:95%"></span></div>
+    </div>
+
+    <div class="skill">
+        <div class="skill-name">JavaScript</div>
+        <div class="skill-bar"><span style="width:55%"></span></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">Hibernate</div>
+        <div class="skill-bar"><span style="width:70%"></span></div>
+    </div>
+    <div class="skill">
+        <div class="skill-name">JDBC</div>
+        <div class="skill-bar"><span style="width:79%"></span></div>
+    </div>
+</section>
+<section id="certificate">
+    <h1>Certifications </h1>
+
+    <div class="education-item">
+        <h3>Advanced Java with SpringBoot</h3>
+         <p class="edu-desc">
+          Provided By 👇
+        </p>
+        <p class="edu-institute">Frontlines EduTech</p>
+        <p class="edu-year">Year: 2025</p>
+        <a href="./Advance javaCertificate.jpg" class="cert-link" target="_blank">View Certificate</a>
+
+       
+    </div>
+
+     <div class="education-item">
+        <h3>SQL and Relational Databases</h3>
+         <p class="edu-desc">
+          Provided By 👇
+        </p>
+        <p class="edu-institute">IBM Developers Skills Network</p>
+        <p class="edu-year">Year: 2023</p>
+        <a href="./SQL certificate.pdf" class="cert-link" target="_blank">View Certificate</a>
+
+       
+    </div>
+</section>
+
+<!-- PROJECTS -->
+
+
+<br>
+<br>
+<section class="home" id="contact">
+    <h1 class="btn"> Get In Touch </h1>
+    <br>
+     <a href="mailto:sakebharath333@gmail.com" download class="btn">
+        sakebharath333@gmail.com
+    </a>
+    <br>
+     <a href="tel:+91-7989330578"download class="btn" >
+          Call
+     </a>
+     <br>
+     <a href="./Resume_Bharath.pdf" download class="btn">
+        Download Bharath`S Resume...
+    </a>
+    
+
+</section>
+ 
+
+<!-- CONTACT -->
+<!-- <section id="contact">
+    <h2 class="center-heading">Contact Me</h2>
+
+    <form class="contact-form">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section> -->
+
+<footer>
+    <div class="social-links">
+        <a href="https://www.linkedin.com/in/bharath-kumar-922679248" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png">
+        </a>
+
+        <a href="https://github.com/Bharath-Sake17" target="_blank">
+            <img src="https://cdn-icons-png.flaticon.com/512/733/733553.png">
+        </a>
+
+        <a href="mailto:sakebharath333@gmail.com">
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png">
+        </a>
+
+        <!-- Phone -->
+        <a href="tel:+91-7989330578">
+            <img src="https://cdn-icons-png.flaticon.com/512/597/597177.png">
+        </a>
+    </div>
+    <!-- <div class="phone-call">
+     <a href="tel:+917989330578">
+    <p class="phone-text">📞 +91 7989330578</p>
+    </a>
+    </div> -->
+    <br>
+    <p>© 2025 Bharath Kumar`S</p>
+</footer>
+
+<script> 
+// Typing animation
+const text = "Bharath Kumar Sake";
+let index = 0;
+function typeEffect(){
+    if(index < text.length){
+        document.getElementById("typing").innerHTML += text.charAt(index);
+        index++;
+        setTimeout(typeEffect, 120);
+    }
+}
+typeEffect();
+
+// Smooth scroll
+document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e){
+        e.preventDefault();
+        document.querySelector(this.getAttribute('href'))
+        .scrollIntoView({behavior:'smooth'});
+    });
+});
+
+// Reveal animation
+const sections = document.querySelectorAll("section");
+const reveal = () => {
+    const trigger = window.innerHeight / 1.2;
+    sections.forEach(sec => {
+        if(sec.getBoundingClientRect().top < trigger){
+            sec.classList.add("show");
+        }
+    });
+};
+window.addEventListener("scroll", reveal);
+reveal();
+</script>
+
+</body>
+</html>
